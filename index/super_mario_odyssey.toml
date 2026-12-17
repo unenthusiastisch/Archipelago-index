@@ -1,0 +1,6 @@
+name = "Super Mario Odyssey"
+home = "https://github.com/Kgamer77/SuperMarioOdysseyArchipelago"
+supported = true
+
+[versions]
+"1.6.3" = { url = "https://github.com/Kgamer77/SuperMarioOdysseyArchipelago/releases/tag/v1.6.3/smo.apworld" }
