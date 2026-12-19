@@ -5,4 +5,4 @@ home = "https://github.com/ksteve35/ScritchyScratchyAP"
 
 [versions]
 # Trage hier die genaue Versionsnummer und den Download-Link deiner .apworld ein
-"0.1.2" = { url = "https://github.com/ksteve35/ScritchyScratchyAP/releases/download/v0.1.2-hotfix.2-linuxtest.2/scritchy_scratchy.apworld", ap_version = "0.1.2" }
+"0.1.2" = { url = "https://github.com/ksteve35/ScritchyScratchyAP/releases/download/v0.1.2-hotfix.2-linuxtest.2/scritchy_scratchy.apworld"}
