@@ -1,0 +1,6 @@
+name = "The Farmer was Replaced"
+display_name = "TFWR"
+home = "https://github.com/seadoggie001/TFWR-APMod"
+
+[versions]
+"0.0.10" = { url = "https://github.com/seadoggie001/TFWR-APMod/releases/download/v0.0.10-beta/tfwr.apworld" }
